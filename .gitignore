@@ -1,0 +1,13 @@
+# Node
+node_modules
+dist
+# Python
+**/__pycache__/
+**/.venv/
+**/*.egg-info/
+# Env & data
+.env
+*.env
+eval/golden/raw/*
+data/*
+model_artifacts/*

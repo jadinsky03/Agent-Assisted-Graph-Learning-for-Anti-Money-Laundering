@@ -1,0 +1,13 @@
+{
+  "name": "co-investigator-aml",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "workspaces": ["apps/*","packages/*","services/*","eval"],
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "format": "pnpm -r format"
+  }
+}
