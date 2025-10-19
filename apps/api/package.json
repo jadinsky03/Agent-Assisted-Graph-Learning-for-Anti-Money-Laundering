@@ -1,0 +1,14 @@
+{
+  "name": "@aml/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "fastify": "^5.6.1",
+    "pino": "^10.1.0"
+  }
+}
