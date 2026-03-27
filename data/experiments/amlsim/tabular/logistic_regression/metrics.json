@@ -1,0 +1,20 @@
+{
+  "model_name": "logistic_regression",
+  "dataset": "amlsim",
+  "accuracy": 0.9513521785623869,
+  "precision": 0.022864982279638735,
+  "recall": 0.847457627118644,
+  "f1": 0.044528553935210956,
+  "roc_auc": 0.9663647087365222,
+  "pr_auc": 0.3238155295730098,
+  "train_size": 793940,
+  "test_size": 529294,
+  "n_features": 28,
+  "positive_rate": 0.0013376308818917274,
+  "train_time_seconds": 50.898133993148804,
+  "tn": 502945,
+  "fp": 25641,
+  "fn": 108,
+  "tp": 600,
+  "timestamp": "2026-01-18T16:33:59.792841"
+}

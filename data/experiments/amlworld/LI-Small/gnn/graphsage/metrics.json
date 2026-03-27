@@ -1,0 +1,21 @@
+{
+  "model_name": "graphsage",
+  "dataset": "amlworld/LI-Small",
+  "pr_auc": 0.014303207798928899,
+  "roc_auc": 0.9398397132865964,
+  "f1": 0.0065202649835689325,
+  "precision": 0.0032714071537262262,
+  "recall": 0.9459459459459459,
+  "accuracy": 0.807450841631704,
+  "train_size": 4154429,
+  "val_size": 1384810,
+  "test_size": 1384810,
+  "positive_rate": 0.0006679616635665298,
+  "train_time_seconds": 21486.826096773148,
+  "best_epoch": 47,
+  "tn": 1117291,
+  "fp": 266594,
+  "fn": 50,
+  "tp": 875,
+  "timestamp": "2026-01-27T14:14:49.483305"
+}

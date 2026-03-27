@@ -1,0 +1,20 @@
+{
+  "model_name": "hist_gradient_boosting",
+  "dataset": "saml-d",
+  "accuracy": 0.8991523014165659,
+  "precision": 0.009624285677345952,
+  "recall": 0.9009924957637376,
+  "f1": 0.019045133692028624,
+  "roc_auc": 0.9665155168280928,
+  "pr_auc": 0.3585537419102881,
+  "train_size": 5702911,
+  "test_size": 3801941,
+  "n_features": 28,
+  "positive_rate": 0.001086550264720047,
+  "train_time_seconds": 37.291337966918945,
+  "tn": 3414802,
+  "fp": 383008,
+  "fn": 409,
+  "tp": 3722,
+  "timestamp": "2026-01-28T19:01:43.487441"
+}

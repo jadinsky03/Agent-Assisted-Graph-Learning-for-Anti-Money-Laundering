@@ -9,6 +9,14 @@
   "dependencies": {
     "dotenv": "^17.2.3",
     "fastify": "^5.6.1",
-    "pino": "^10.1.0"
+    "pino": "^10.1.0",
+    "uuid": "^9.0.0",
+    "zod": "^4.1.12",
+    "@aml/tools": "workspace:*",
+    "@aml/schemas": "workspace:*",
+    "@aml/agents": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.0"
   }
 }

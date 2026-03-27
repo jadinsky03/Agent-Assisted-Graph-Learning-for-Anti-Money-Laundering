@@ -1,0 +1,20 @@
+{
+  "model_name": "decision_tree",
+  "dataset": "amlworld/LI-Small",
+  "accuracy": 0.9378394870054376,
+  "precision": 0.004783354160006975,
+  "recall": 0.4697488584474886,
+  "f1": 0.009470274499876299,
+  "roc_auc": 0.7115613011250445,
+  "pr_auc": 0.007963530540787337,
+  "train_size": 4154429,
+  "test_size": 2769620,
+  "n_features": 28,
+  "positive_rate": 0.000632577754348972,
+  "train_time_seconds": 63.685455083847046,
+  "tn": 2596636,
+  "fp": 171232,
+  "fn": 929,
+  "tp": 823,
+  "timestamp": "2026-01-18T16:50:10.212137"
+}

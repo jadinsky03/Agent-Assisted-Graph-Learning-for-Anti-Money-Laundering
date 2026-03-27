@@ -1,0 +1,20 @@
+{
+  "model_name": "hist_gradient_boosting",
+  "dataset": "amlworld/LI-Small",
+  "accuracy": 0.7902921700449881,
+  "precision": 0.002939141571513675,
+  "recall": 0.9771689497716894,
+  "f1": 0.0058606553869590145,
+  "roc_auc": 0.9425033381733837,
+  "pr_auc": 0.017065902945231748,
+  "train_size": 4154429,
+  "test_size": 2769620,
+  "n_features": 28,
+  "positive_rate": 0.000632577754348972,
+  "train_time_seconds": 16.060100078582764,
+  "tn": 2187097,
+  "fp": 580771,
+  "fn": 40,
+  "tp": 1712,
+  "timestamp": "2026-01-18T16:57:17.633794"
+}

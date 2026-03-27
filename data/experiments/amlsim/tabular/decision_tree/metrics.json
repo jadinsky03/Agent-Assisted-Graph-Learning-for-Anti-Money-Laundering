@@ -1,0 +1,20 @@
+{
+  "model_name": "decision_tree",
+  "dataset": "amlsim",
+  "accuracy": 0.9984450985652586,
+  "precision": 0.45901639344262296,
+  "recall": 0.9096045197740112,
+  "f1": 0.6101373756513501,
+  "roc_auc": 0.954694962112008,
+  "pr_auc": 0.8969141831307067,
+  "train_size": 793940,
+  "test_size": 529294,
+  "n_features": 28,
+  "positive_rate": 0.0013376308818917274,
+  "train_time_seconds": 3.1337599754333496,
+  "tn": 527827,
+  "fp": 759,
+  "fn": 64,
+  "tp": 644,
+  "timestamp": "2026-01-18T16:34:14.096282"
+}

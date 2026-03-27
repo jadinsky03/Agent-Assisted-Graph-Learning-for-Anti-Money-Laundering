@@ -1,1 +1,19 @@
-{"name":"@aml/agents","version":"0.0.0","private":true,"type":"module","dependencies":{"zod":"^4.1.12"}}
+{
+  "name": "@aml/agents",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.1.12",
+    "uuid": "^9.0.0",
+    "@aml/tools": "workspace:*",
+    "@aml/schemas": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.0",
+    "vitest": "^1.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model_name": "logistic_regression",
+  "dataset": "amlworld/LI-Small",
+  "accuracy": 0.19602364223250843,
+  "precision": 0.0005750792698064528,
+  "recall": 0.7311643835616438,
+  "f1": 0.0011492546218023739,
+  "roc_auc": 0.4874606529574057,
+  "pr_auc": 0.0008660596739122112,
+  "train_size": 4154429,
+  "test_size": 2769620,
+  "n_features": 28,
+  "positive_rate": 0.000632577754348972,
+  "train_time_seconds": 36.933330059051514,
+  "tn": 541630,
+  "fp": 2226238,
+  "fn": 471,
+  "tp": 1281,
+  "timestamp": "2026-01-18T16:47:07.017653"
+}

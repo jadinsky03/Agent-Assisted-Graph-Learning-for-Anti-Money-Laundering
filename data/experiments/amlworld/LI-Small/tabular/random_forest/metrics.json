@@ -1,0 +1,20 @@
+{
+  "model_name": "random_forest",
+  "dataset": "amlworld/LI-Small",
+  "accuracy": 0.990027873859952,
+  "precision": 0.014526481738673474,
+  "recall": 0.2208904109589041,
+  "f1": 0.02726024020004931,
+  "roc_auc": 0.9288317286109198,
+  "pr_auc": 0.009917650500072492,
+  "train_size": 4154429,
+  "test_size": 2769620,
+  "n_features": 28,
+  "positive_rate": 0.000632577754348972,
+  "train_time_seconds": 103.90636682510376,
+  "tn": 2741614,
+  "fp": 26254,
+  "fn": 1365,
+  "tp": 387,
+  "timestamp": "2026-01-18T16:49:02.062686"
+}

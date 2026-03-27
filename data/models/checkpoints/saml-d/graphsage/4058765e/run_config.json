@@ -1,0 +1,17 @@
+{
+  "model_type": "graphsage",
+  "node_in_dim": 10,
+  "edge_in_dim": 10,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "neighbor_sampling": true,
+  "num_neighbors": [
+    10,
+    5
+  ],
+  "learning_rate": 0.001,
+  "seed": 42,
+  "edge_batch_size": 4096,
+  "accum_steps": 1
+}

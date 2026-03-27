@@ -1,0 +1,35 @@
+{
+  "dataset": "amlworld",
+  "variant": "LI-Small",
+  "task": "edge_classification",
+  "subject_type": "transaction",
+  "subject_id": "amlworld_4521893",
+  "timestamp": "2026-01-18T14:32:00Z",
+  "model_name": "graphsage",
+  "model_version": "amlworld-li-small-graphsage-v1.0",
+  "score_raw": 0.8723,
+  "calibrated_score": 0.71,
+  "decision": "alert",
+  "alert_policy": {
+    "type": "top_quantile",
+    "params": {
+      "q": 0.001,
+      "window": "day"
+    },
+    "selected_rank": 23,
+    "population": 28500
+  },
+  "evidence": {
+    "top_features": [
+      { "name": "src_out_degree_log", "value": 4.2, "contribution": 0.31 },
+      { "name": "amount_zscore", "value": 2.8, "contribution": 0.22 },
+      { "name": "is_night", "value": true, "contribution": 0.15 }
+    ],
+    "graph_summary": {
+      "src_id": "bank1_acct789",
+      "dst_id": "bank3_acct123",
+      "src_degree": 67,
+      "dst_degree": 12
+    }
+  }
+}

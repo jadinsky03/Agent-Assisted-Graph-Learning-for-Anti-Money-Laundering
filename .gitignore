@@ -1,13 +1,45 @@
 # Node
-node_modules
-dist
+node_modules/
+dist/
+.cache/
+*.tsbuildinfo
+
 # Python
 **/__pycache__/
 **/.venv/
 **/*.egg-info/
-# Env & data
+**/.pytest_cache/
+**/.mypy_cache/
+
+# OS
+.DS_Store
+**/.DS_Store
+
+# Environment / secrets
 .env
 *.env
-eval/golden/raw/*
-data/*
-model_artifacts/*
+
+# Raw datasets — too large for git; obtain via source download
+data/datasets/amlworld/raw/
+data/datasets/saml-d/raw/
+data/datasets/amlsim/raw/
+data/datasets/synthaml/raw/
+
+# Processed datasets — distributed via GitHub Releases (see README)
+data/datasets/amlworld/processed/
+data/datasets/saml-d/processed/
+data/datasets/amlsim/processed/
+data/datasets/synthaml/processed/
+
+# Release asset archives — generated locally, uploaded manually to GitHub Releases
+release_assets/
+
+# Runtime-generated API artefacts
+apps/api/data/
+
+# Logs / temporary ML outputs
+services/aml-ml/logs/
+services/aml-ml/*.jsonl
+
+# Legacy local-only paths
+model_artifacts/
